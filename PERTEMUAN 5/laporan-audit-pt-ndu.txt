@@ -1,0 +1,121 @@
+================================================================================
+LAPORAN AUDIT SIKLUS PENJUALAN DAN PENAGIHAN
+PT NUSANTARA DISTRIBUSI UTAMA (PT NDU) - TAHUN BUKU 2023
+Verifikasi Alur Mundur (Backward Audit Trail) & Pengujian Substantif
+================================================================================
+
+1. RINGKASAN EKSEKUTIF
+--------------------------------------------------------------------------------
+Pemeriksaan audit atas Siklus Penjualan dan Penagihan PT Nusantara Distribusi 
+Utama (PT NDU) untuk tahun buku yang berakhir pada 31 Desember 2023 dilakukan 
+berdasarkan Standar Audit (SA 315/330) dan Metodologi 4 Langkah Arens (Bab 14).
+
+Auditor menerapkan verifikasi alur mundur (Backward Audit Trail) dari Laporan 
+Keuangan ke Buku Besar, Buku Pembantu Piutang, Jurnal Penjualan, hingga Dokumen 
+Sumber (Sales Order, Bill of Lading, dan Sales Invoice) untuk menguji asersi 
+Keterjadian (Occurrence), Kelengkapan (Completeness), Akurasi (Accuracy), 
+serta Pisah Batas (Cutoff).
+
+Berdasarkan pengujian substantif, ditemukan 3 (tiga) anomali material yang 
+memerlukan Jurnal Penyesuaian Audit (AJE) dengan dampak bersih penurunan saldo 
+Penjualan Kredit dan Piutang Usaha sebesar Rp 240.000.000.
+
+
+2. PERBANDINGAN SALDO SEBELUM VS SESUDAH AUDIT (AUDITED BALANCE)
+--------------------------------------------------------------------------------
+Kode Akun | Nama Akun                    | Unaudited (Rp) | Koreksi AJE (Rp) | Audited (Rp)
+----------+------------------------------+----------------+------------------+--------------
+41100     | Penjualan Kredit             | 4.850.000.000  |   (240.000.000)  | 4.610.000.000
+41200     | Retur & Pengurangan Penjualan|  (120.000.000) |              0   | (120.000.000)
+----------+------------------------------+----------------+------------------+--------------
+41000     | TOTAL PENJUALAN BERSIH       | 4.730.000.000  |   (240.000.000)  | 4.490.000.000
+
+11200     | Piutang Usaha                | 1.250.000.000  |   (240.000.000)  | 1.010.000.000
+11250     | Cadangan Kerugian Piutang    |   (62.500.000) |    (15.000.000)  |  (77.500.000)
+----------+------------------------------+----------------+------------------+--------------
+11290     | PIUTANG USAHA BERSIH (NRV)   | 1.187.500.000  |   (255.000.000)  |   932.500.000
+
+
+3. RINCIAN TEMUAN ANOMALI AUDIT
+--------------------------------------------------------------------------------
+[ANOMALI 1] Penjualan Fiktif - CV Megah Utama (Faktur No. INV-2023-1102)
+- Nilai Transaksi : Rp 450.000.000
+- Temuan Audit    : Penjualan dicatat dalam Jurnal Penjualan tanpa didukung 
+                    dokumen pengiriman barang (Bill of Lading / Surat Jalan N/A).
+- Asersi Terlanggar: Keterjadian (Occurrence).
+- Dampak Lapkeu   : Overstatement Penjualan Kredit & Piutang Usaha Rp 450.000.000.
+- Tindakan Koreksi: Dibeli penyesuaian pembatalan total melalui AJE-01.
+
+[ANOMALI 2] Unbilled Shipment - PT Bintang Timur (Surat Jalan No. BL-2023-8805)
+- Nilai Transaksi : Rp 210.000.000
+- Temuan Audit    : Pengiriman barang telah dilakukan pada 31 Desember 2023, 
+                    namun faktur penjualan belum diterbitkan/dicatat hingga 
+                    akhir periode buku.
+- Asersi Terlanggar: Kelengkapan (Completeness) & Pisah Batas (Cutoff).
+- Dampak Lapkeu   : Understatement Penjualan Kredit & Piutang Usaha Rp 210.000.000.
+- Tindakan Koreksi: Dicatat sebagai akumulasi penjualan periode 2023 via AJE-02.
+
+[ANOMALI 3] Diskon Tanpa Otorisasi - PT Cahaya Kembar (Faktur No. INV-2023-1103)
+- Nilai Transaksi : Rp 280.000.000 (Diskon manual 25%)
+- Temuan Audit    : Pemberian diskon khusus dilakukan secara input manual tanpa 
+                    Form Otorisasi Diskon tertulis/digital dari Pejabat Penjualan.
+- Asersi Terlanggar: Akurasi (Accuracy) & Otorisasi (Authorization).
+- Dampak Lapkeu   : Potensi salah saji pengakuan nilai bersih moneter.
+- Tindakan Koreksi: Perbaikan prosedur otorisasi dan kontrol aplikasi ERP.
+
+
+4. MATRIKS AYAT JURNAL PENYESUAIAN AUDIT (AJE)
+--------------------------------------------------------------------------------
+No. AJE | Nama Akun & Deskripsi Transaksi                  | Debet (Rp)   | Kredit (Rp)
+--------+--------------------------------------------------+--------------+--------------
+AJE-01  | Dr. Penjualan Kredit                             | 450.000.000  |            0
+        | Cr. Piutang Usaha (CV Megah Utama)               |            0 | 450.000.000
+        | (Membatalkan penjualan fiktif tanpa Bill of Lading)
+
+AJE-02  | Dr. Piutang Usaha (PT Bintang Timur)             | 210.000.000  |            0
+        | Cr. Penjualan Kredit                             |            0 | 210.000.000
+        | (Mencatat pengiriman 31/12/23 yang belum difakturkan)
+
+AJE-03  | Dr. Beban Piutang Ragu-Ragu                      |  15.000.000  |            0
+        | Cr. Cadangan Kerugian Piutang                    |            0 |  15.000.000
+        | (Penyesuaian cadangan piutang overlimit PT Buana Konstruksi)
+--------+--------------------------------------------------+--------------+--------------
+TOTAL   | TOTAL JURNAL PENYESUAIAN AUDIT                   | 675.000.000  | 675.000.000
+
+
+5. BUKU PEMBANTU PIUTANG (AR AGED TRIAL BALANCE AUDITED)
+--------------------------------------------------------------------------------
+Pelanggan           | Total Saldo (Rp)| 0-30 Hari     | 31-60 Hari  | >90 Hari (Macet) | Status Audit
+--------------------+-----------------+---------------+-------------+------------------+-----------------------------
+PT Sentrosa Jaya    |     150.000.000 |   150.000.000 |           0 |                0 | Konfirmasi Match (Valid)
+CV Megah Utama      |               0 |             0 |           0 |                0 | Dibatalkan (AJE-01)
+PT Cahaya Kembar    |     280.000.000 |   280.000.000 |           0 |                0 | Koreksi Kontrol Otorisasi
+PT Bintang Timur    |     210.000.000 |   210.000.000 |           0 |                0 | Ditambahkan (AJE-02)
+PT Technika Utama   |     120.000.000 |             0 | 120.000.000 |                0 | Konfirmasi Match (Valid)
+PT Buana Konstruksi |      40.000.000 |             0 |           0 |       40.000.000 | Overlimit (AJE-03 CKP +15jt)
+--------------------+-----------------+---------------+-------------+------------------+-----------------------------
+TOTAL AUDITED       |   1.010.000.000 |   640.000.000 | 120.000.000 |       40.000.000 | Sesuai GL #11200
+
+
+6. REKOMENDASI PENGENDALIAN INTERNAL (KERANGKA COSO)
+--------------------------------------------------------------------------------
+1. Otomatisasi Matching 3-Arah (3-Way Match System):
+   Sistem ERP harus mengunci penerbitan Faktur Penjualan (Invoice) agar tidak 
+   dapat diproses tanpa adanya konfirmasi verifikasi digital Surat Jalan (Bill of 
+   Lading) yang valid dari bagian gudang/pengiriman.
+
+2. Kontrol Aplikasi Atas Price List & Diskon:
+   Mengunci Database Price List utama dan membatasi input manual diskon secara 
+   sistem. Setiap pemotongan harga khusus wajib mengunggah/melampirkan approval 
+   digital dari VP Penjualan.
+
+3. Pengujian Pisah Batas (Cutoff Test):
+   Tim Akuntansi dan Auditor Internal wajib melakukan pengujian pisah batas 
+   penjualan secara berkala dalam rentang waktu 15 hari sebelum dan sesudah 
+   tanggal penutupan buku (31 Desember).
+
+================================================================================
+Disiapkan oleh : Tim Auditor Senior Independen
+Klien          : PT Nusantara Distribusi Utama (PT NDU)
+Tanggal        : 31 Desember 2023
+================================================================================
